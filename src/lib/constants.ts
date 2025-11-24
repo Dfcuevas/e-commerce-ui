@@ -1,4 +1,6 @@
-export const products = [
+import { ProductType } from "@/types/productTypes";
+
+export const products: ProductType[] = [
   {
     id: 1,
     name: "Adidas CoreFit T-Shirt",

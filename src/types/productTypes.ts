@@ -31,7 +31,7 @@ export type ProductImages = {
 /**
  * Main Product type
  */
-export type Product = {
+export type ProductType = {
   id: number | string;
   name: string;
   shortDescription: string;
